@@ -6,7 +6,7 @@ body{
 header{
     text-align: center;
     background-color: rgb(206, 24, 24);
-    color: whitesmoke;
+    color: whitesmoke;    
 }
 
 .container{
@@ -121,7 +121,7 @@ header{
     font-size: 15px;
 }
 
-.ticket-container {
+.ticket_area {
     display: grid;
     grid-template-columns: repeat(3, 1fr); 
     gap: 15px; 
@@ -199,3 +199,83 @@ footer{
 
 
 
+@media (max-width: 376px){
+
+    body{
+        margin: 0px;
+        padding: 0px;
+    }
+
+    header{
+        flex-direction: column;
+        width: 100%;
+        padding: 0px;
+        margin-top: 0px;
+        font-size: small;
+    }
+
+    #h3heading{
+        flex-direction: column;
+        margin: 0px;
+        padding: 0px;
+        width: 100%;
+    }
+
+    .container{
+        flex-direction: column;
+        margin: 0px;
+        padding: 0px;
+    }
+
+    .left{
+        margin: 0px;
+        padding: 0px;
+        flex-direction: column;
+        width: 100%;
+        border: none;
+    }
+
+    #newTicked_Id{
+        border: 1px 0px 1px 0px solid rgb(153, 148, 148);
+        text-align: center;
+
+        
+    }
+
+    .right{
+        flex-direction: column;
+        width: 100%;
+        margin: 0px;
+        padding: 0px;
+    }
+
+    .filter{
+        width: 100%;
+        margin-bottom: 0px;
+        padding-top: 0px;
+        padding-bottom: 0px;
+        padding-left: 0px;
+    }
+
+    .ticket-container{
+        display: grid;
+        grid-template-columns: 1fr; 
+        padding: 0px;
+    }
+
+    .ticket_area{
+        display: flex;
+        flex-direction: column;
+        padding-left: 30px;
+        padding-right: 30px;
+        padding-bottom: 50px;
+    }
+    
+    .sampleTicked_Id{
+        flex-direction: column;
+        width: 100%;
+        margin-bottom:  25px;
+    }
+
+
+}

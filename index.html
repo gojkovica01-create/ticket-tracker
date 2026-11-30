@@ -23,11 +23,11 @@
                     <textarea class="ticketForm" id="description_Id" maxlength="1000"></textarea><br>
 
                     <input class="ticketForm" type="radio" id="status-open" name="status" value="open" checked>
-                    <label class="ticketForm" for="status-otvoren">Open</label>
+                    <label class="ticketForm" for="status-open">Open</label>
 
                     <input class="ticketForm" type="radio" id="status-closed" name="status" value="closed">
 
-                    <label for="status-zatvoren" class="ticketForm">Closed</label><br><br>
+                    <label for="status-closed" class="ticketForm">Closed</label><br><br>
 
                     <label class="ticketForm" for="prirotiy">Priority</label><br><br>
                     <select id="prirotiy" >
@@ -50,8 +50,8 @@
                 <div class="right">
 
                         <div id="filter" class="filter">
-                            <button class="filterBtn">All</button>
-                            <button class="filterBtn">Newest</button>
+                            <button class="filterBtn" if="allBtn">All</button>
+                            <button class="filterBtn" id="newestBtn">Newest</button>
                             <button class="filterBtn">Oldest</button>
                             <button class="filterBtn">By Priority</button>
                             
@@ -60,10 +60,12 @@
                                 <option><button class="filterBtn">By status</button></option>
                                 <option><button class="filterBtn">By priority</button></option>
                             </select>
-                            <input type="search" id="serchBar">
+                            <input type="search" id="serchBar" placeholder="search">
                         </div>
                         <p id="showNmb">Showing 3 of 12 ticket</p>
-                <div class="ticket-container">        
+
+                <div class="ticket-container">
+                    <div class="ticket_area">    
                     <div class="sampleTicked_Id">
                         <div id="ticket_header">
                             <h4 id="ticketh4">Login page error</h4>
@@ -133,7 +135,6 @@
                                     <button class="right_btn" id="delete_btn">Delete</button><br>
                                     <button class="right_btn" id="edit_btn">Edit</button>
                                 </div>
-                                
                             </div>
                         </div>
                     </div>
@@ -141,6 +142,7 @@
             </div>
         </div>
     </div>
+</div>    
         <footer>
             <h3>Coppyright © 2026</h5>
         </footer>
