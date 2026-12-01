@@ -7,6 +7,48 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+    <header>
+        <a href="index.html"><h1>Ticket Tracker</h1></a>
+    </header>
+
+    <div id="filter" class="filter">
+                <button class="filterBtn" id="allBtn">All</button>
+                <button class="filterBtn" id="newestBtn">Newest</button>
+                <button class="filterBtn">Oldest</button>
+                <button class="filterBtn">By Priority</button>
+
+                <select>
+                    <option><button class="filterBtn">Default</button></option>
+                    <option><button class="filterBtn">By status</button></option>
+                    <option><button class="filterBtn">By priority</button></option>
+                </select>
+                <div id="search">
+                    <input type="search" id="serchBar" placeholder="search">
+                </div>
+            </div>
+
+        <div class="left">
+            <button id="newTicketBtn"><a href="form.html">Create New Ticket</a></button>
+        </div>
+        <div class="right">
+            
+            <p id="showNmb">Showing 3 of 12 ticket</p>
+
+            <div id="main-container" class="ticket-container">
+                <div class="ticket_area">
+                    <div class="sampleTicked_Id">
+                        
+                          
+                    </div>
+                </div>
+            </div>
+        </div>
     
+
+    <footer>
+        <h3>Coppyright © 2026</h3>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
 </body>
 </html>
