@@ -10,6 +10,7 @@ import { loadTickets, saveTickets } from "./storage.js";
     const showMore = document.getElementById("showMoreBtn");
     const showLess = document.getElementById("showLessBtn");
 
+    
 export function renderTickets(customTickets = null) {
 
     if(customTickets !== null){
@@ -26,7 +27,7 @@ export function renderTickets(customTickets = null) {
 
 }
 
-function showElements() {
+export function showElements() {
     const container = document.querySelector(".ticket_area");
     container.innerHTML = "";
 
@@ -47,10 +48,11 @@ function showElements() {
         <div class="ticket-section">
             <div class="sampleTicked_Id" data-id="${element.id}">
                 <div class="ticket_header">
-                    <h4>${element.title}</h4>
+                    <h4 id="title">${element.title}</h4>
                 </div>
                 <div>
                     <p class="description_sample">${element.description}</p>
+                    <span class="error-message"></span>
                 </div>
                 <div class="container_ticket">
                     <div class="ticket_left">
@@ -73,6 +75,7 @@ function showElements() {
         container.innerHTML += html;
     });
 }
+
 
 document.addEventListener('click', (event) => {
     if (event.target.closest('.edit_btn')) {

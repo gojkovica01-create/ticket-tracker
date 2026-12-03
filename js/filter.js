@@ -17,8 +17,6 @@ import { loadTickets } from "./storage.js";
     return list.filter((tiket) => tiket.status === "open");
 }
 
-    
-
     function sortByPriority(list){
         const critical = list.filter((ticket) => ticket.priority === "critical");
         const high = list.filter((ticket) => ticket.priority === "high");
@@ -28,6 +26,23 @@ import { loadTickets } from "./storage.js";
         return [...critical, ...high, ...medium, ...low];
 }
 
+    //bug after deleting character, only one ticket renders
+    function filterBySearch(list) {
+    const searchInput = document.getElementById("serchBar"); 
+    const searchValue = searchInput.value.toLowerCase().trim();
+
+    return list.filter((ticket) => 
+        ticket.title.toLowerCase().includes(searchValue) ||
+        ticket.description.toLowerCase().includes(searchValue)
+    );
+}
+
+    const searchBar = document.getElementById("serchBar");
+        if (searchBar) {
+        searchBar.addEventListener("input", () => {
+        renderTickets(filterBySearch(loadTickets()));
+    });
+}
     document.addEventListener('click', (event) => {
         if (event.target.closest('.allBtn')) {
             renderTickets(allTickets(loadTickets()));
@@ -45,4 +60,5 @@ import { loadTickets } from "./storage.js";
             renderTickets(byStatusTickets(loadTickets()));
         }
     });
+    
 renderTickets();

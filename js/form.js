@@ -1,5 +1,6 @@
 import { loadTickets, saveTickets } from "./storage.js";
 
+
 const ticketStorage = loadTickets();
 const params = new URLSearchParams(window.location.search);
 const ticketId = params.get("ticketId");
@@ -35,6 +36,7 @@ document.getElementById("button").addEventListener('click', function(e) {
         date: new Date().toLocaleDateString('sr-RS'),
         dateUpd: new Date().toLocaleDateString('sr-RS'),
     };
+
 
     const currentTickets = loadTickets();
 
