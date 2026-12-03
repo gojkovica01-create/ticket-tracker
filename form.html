@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket-tracker</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html"><h1>Ticket Tracker</h1></a>
+    </header>
+        <div class="ticketForm">
+            <div id="ticketDiv">
+                <form id="newTicked_Id">
+                    <h3 id="h3heading">Create new Ticket</h3>
+
+                    <label class="ticketForm">Title</label><br>
+                    <input class="ticketForm" id="title_Id"><br>
+                    <span id="title-error"></span>
+
+                    <label class="ticketForm">Description</label><br>
+                    <textarea class="ticketForm" id="description_Id"></textarea><br>
+                    <span id="description-error"></span>
+
+                    <input class="ticketForm" type="radio" id="status-open" name="status" value="open" checked>
+                    <label class="ticketForm" for="status-open" >Open</label>
+
+                    <input class="ticketForm" type="radio" id="status-closed" name="status" value="closed">
+                    <label for="status-closed" class="ticketForm" >Closed</label><br><br>
+
+                    <label class="ticketForm" for="priority">Priority</label><br><br>
+                    <select id="priority" >
+                        <option value="critical" id="critical">Criitical</option>
+                        <option value="high" id="high">High</option>
+                        <option value="medium" id="medium" selected>Medium</option>
+                        <option value="low" id="low">Low</option>
+                    </select><br>
+               
+                    <select class="ticketForm" id="assigned">
+                        <option>Mark</option>
+                        <option>John</option>
+                        <option>Ana</option>
+                    </select><br>
+
+                    <button id="button" class="ticketForm" type="submit">Submit</button>
+                </form>
+            </div>
+         </div>
+        <footer>
+            <h3>Coppyright © 2026</h5>
+        </footer>
+        <script type="module" src="js/validation.js"></script>
+        <script type="module" src="js/form.js"></script>
+        <script type="module" src="js/darkMode.js"></script>
+        
+</body>
+</html>
