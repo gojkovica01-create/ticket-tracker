@@ -1,24 +1,41 @@
 # Ticket Tracker
 
+A browser based ticket tracking web page built with HTML, CSS, JS. It alows users to store tickets in localStorage.
 
-File structure:
+# Features
+
+*Creating new ticket
+*Editing existing ticket
+*Deleting existing ticket
+*Live search 
+*Sorting ticket by date (Newest, Oldest)
+*Sorting ticket by Priority
+*Sorting tickets by Status
+*Dark mode
+
+
+## File structure:
 
 ticket-tracker
 │
-├───css
-│    └──style.css
+├────css
+│     └──style.css
 │
-├────js
-│    ├─filter.js
-│    ├─form.js
-│    ├─main.js
-│    ├─storage.js
-│    ├─ui.js
-│    └─validation.js
+├─────js
+│     ├─filter.js
+│     ├─form.js
+│     ├─main.js
+│     ├─storage.js
+│     ├─ui.js
+│     └─validation.js
 │
-├────.gitignore
+├─────.gitignore
 │
-├────form.html
-├────index.html
+├─────form.html
+├─────index.html
 │
-└────README.md
+└─────README.md
+
+## How to use
+Open project folder in VS Code.
+Run index.html using Live Server.

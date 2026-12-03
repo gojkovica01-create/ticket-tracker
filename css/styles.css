@@ -401,6 +401,10 @@ footer h3{
     overflow: hidden;
 }
 
+    #description-error{
+        color: rgb(191, 17, 17);
+}
+
 @media (max-width: 376px){
 
     body{

@@ -27,6 +27,7 @@ import { loadTickets } from "./storage.js";
 }
 
     //bug after deleting character, only one ticket renders
+    
     function filterBySearch(list) {
     const searchInput = document.getElementById("serchBar"); 
     const searchValue = searchInput.value.toLowerCase().trim();

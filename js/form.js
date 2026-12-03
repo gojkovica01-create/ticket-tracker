@@ -1,5 +1,5 @@
 import { loadTickets, saveTickets } from "./storage.js";
-
+import { validateForm } from "./validation.js";
 
 const ticketStorage = loadTickets();
 const params = new URLSearchParams(window.location.search);
@@ -26,6 +26,10 @@ if (existingTicket) {
 document.getElementById("button").addEventListener('click', function(e) {
     e.preventDefault(); 
 
+    if(!validateForm()){
+        return;
+    };
+
     let ticketData = {
         id: ticketId ?? Date.now() + "-" + crypto.randomUUID(),
         title: document.getElementById('title_Id').value,
@@ -34,7 +38,6 @@ document.getElementById("button").addEventListener('click', function(e) {
         priority: document.getElementById('priority').value,
         assigned: document.getElementById('assigned').value,
         date: new Date().toLocaleDateString('sr-RS'),
-        dateUpd: new Date().toLocaleDateString('sr-RS'),
     };
 
 

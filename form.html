@@ -16,11 +16,12 @@
                     <h3 id="h3heading">Create new Ticket</h3>
 
                     <label class="ticketForm">Title</label><br>
-                    <input class="ticketForm" id="title_Id"  minlength="3" maxlength="100" required><br>
-                    <span class="error-message"></span>
+                    <input class="ticketForm" id="title_Id"><br>
+                    <span id="title-error"></span>
 
                     <label class="ticketForm">Description</label><br>
-                    <textarea class="ticketForm" id="description_Id" maxlength="1000"></textarea><br>
+                    <textarea class="ticketForm" id="description_Id"></textarea><br>
+                    <span id="description-error"></span>
 
                     <input class="ticketForm" type="radio" id="status-open" name="status" value="open" checked>
                     <label class="ticketForm" for="status-open" >Open</label>
@@ -49,7 +50,9 @@
         <footer>
             <h3>Coppyright © 2026</h5>
         </footer>
+        <script type="module" src="js/validation.js"></script>
         <script type="module" src="js/form.js"></script>
         <script type="module" src="js/darkMode.js"></script>
+        
 </body>
 </html>
