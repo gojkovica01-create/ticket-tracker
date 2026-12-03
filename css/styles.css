@@ -1,0 +1,281 @@
+body{
+    margin: 0;
+    background-color: wheat;
+}
+
+header{
+    text-align: center;
+    background-color: rgb(206, 24, 24);
+    color: whitesmoke;    
+}
+
+.container{
+    display: flex;
+}
+
+#newTicked_Id {
+    border: 1px solid rgb(153, 148, 148);
+    text-align: center;
+}
+
+#h3heading{
+    margin-top: 0;
+    background-color: rgb(206, 24, 24);
+    color: whitesmoke;
+}
+
+.ticketForm{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#title_Id{
+    width: 90%;
+    height: 30px;
+}
+
+#prirotiy{
+    height: 45px;
+    width: 150px;
+    font-size: 15px;
+    text-align: center;
+}
+
+#assigned{
+    height: 45px;
+    width: 150px;
+    font-size: 15px;
+    text-align: center;
+}
+
+#button{
+    height: 45px;
+    width: 150px;
+    font-size: 15px;
+    text-align: center;
+}
+
+#description_Id{
+    resize: none;
+    width: 90%;
+    height: 70px;
+}
+
+.left{
+    width: 25%;
+    padding-right: 15px;
+    padding-left: 10px;
+    border-right: 1px solid rgb(189, 180, 180);
+}
+.right{
+    width: 70%;
+    margin-left: 0;
+}
+
+.filter{
+    margin-left: 0;
+    margin-bottom: 15px;
+    padding-left: 20px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    width: 100%;
+    background-color: rgb(240, 110, 110);
+}
+
+.filterBtn{
+    border: none;
+    font-size: 15px;
+    background-color: rgb(236, 207, 188);
+    color: rgb(182, 118, 21);
+    cursor: pointer;
+}
+
+.filterBtn:hover{
+    background-color: rgb(241, 143, 93);
+}
+
+#serchBar{
+    background-color: rgb(252, 230, 230);
+    border-radius: 3px;
+    border: none;
+}
+
+#critical{
+    background-color: red;
+}
+
+#high{
+    background-color: rgb(224, 146, 1);
+}
+
+#medium{
+    background-color: rgb(36, 36, 241);
+}
+
+#low{
+    background-color: rgb(2, 201, 2);
+}
+
+#showNmb{
+    text-align: right;
+    font-size: 15px;
+}
+
+.ticket_area {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 15px; 
+    padding-left: 15px; 
+}
+
+.sampleTicked_Id {
+    width: 100%; 
+    box-sizing: border-box; 
+    border: 2px solid #afa7a7;
+    border-radius: 5px;
+}
+
+#ticketh4{
+    text-align: center;
+    border-bottom: 1px solid rgb(189, 183, 183);
+    padding-bottom: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(252, 31, 31);
+}
+
+#description_sample{
+    border-bottom: 1px solid #afa7a7;
+    text-align: left;
+    padding: 10px 20px;
+}
+
+.container_ticket{
+    display: flex;
+}
+
+.ticket_left{
+   width: 60%;
+   padding: 5px 0px 5px 15px;
+}
+
+.sample-status-open{
+    padding-bottom: 20px;
+}
+
+.sample-priority{
+    background-color: rgb(36, 36, 241);
+}
+
+.right_btn{
+    margin-bottom: 5px;
+    width: 70px;
+    height: 25px;
+    font-size: 15px;
+}
+
+#delete_btn{
+    background-color: rgb(252, 160, 40);
+}
+
+#delete_btn:hover{
+    background-color: rgb(253, 52, 52);
+}
+
+#edit_btn{
+    background-color: rgb(81, 81, 241);
+}
+
+#edit_btn:hover{
+    background-color: rgb(112, 8, 138);
+}
+
+footer{
+    background-color: rgb(206, 24, 24);
+    text-align: center;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: whitesmoke;
+}
+
+
+
+@media (max-width: 376px){
+
+    body{
+        margin: 0px;
+        padding: 0px;
+    }
+
+    header{
+        flex-direction: column;
+        width: 100%;
+        padding: 0px;
+        margin-top: 0px;
+        font-size: small;
+    }
+
+    #h3heading{
+        flex-direction: column;
+        margin: 0px;
+        padding: 0px;
+        width: 100%;
+    }
+
+    .container{
+        flex-direction: column;
+        margin: 0px;
+        padding: 0px;
+    }
+
+    .left{
+        margin: 0px;
+        padding: 0px;
+        flex-direction: column;
+        width: 100%;
+        border: none;
+    }
+
+    #newTicked_Id{
+        border: 1px 0px 1px 0px solid rgb(153, 148, 148);
+        text-align: center;
+
+        
+    }
+
+    .right{
+        flex-direction: column;
+        width: 100%;
+        margin: 0px;
+        padding: 0px;
+    }
+
+    .filter{
+        width: 100%;
+        margin-bottom: 0px;
+        padding-top: 0px;
+        padding-bottom: 0px;
+        padding-left: 0px;
+    }
+
+    .ticket-container{
+        display: grid;
+        grid-template-columns: 1fr; 
+        padding: 0px;
+    }
+
+    .ticket_area{
+        display: flex;
+        flex-direction: column;
+        padding-left: 30px;
+        padding-right: 30px;
+        padding-bottom: 50px;
+    }
+    
+    .sampleTicked_Id{
+        flex-direction: column;
+        width: 100%;
+        margin-bottom:  25px;
+    }
+
+
+}

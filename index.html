@@ -7,6 +7,144 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    
+    <header>
+        <h1> Ticket Tracker </h1>
+    </header>
+        <div class="container">
+            
+            <div class="left">
+                <form id="newTicked_Id">
+                    <h3 id="h3heading">Create new Ticket</h3>
+
+                    <label class="ticketForm">Title</label><br>
+                    <input class="ticketForm" id="title_Id"  minlength="3" maxlength="100" required><br>
+
+                    <label class="ticketForm">Description</label><br>
+                    <textarea class="ticketForm" id="description_Id" maxlength="1000"></textarea><br>
+
+                    <input class="ticketForm" type="radio" id="status-open" name="status" value="open" checked>
+                    <label class="ticketForm" for="status-open">Open</label>
+
+                    <input class="ticketForm" type="radio" id="status-closed" name="status" value="closed">
+
+                    <label for="status-closed" class="ticketForm">Closed</label><br><br>
+
+                    <label class="ticketForm" for="prirotiy">Priority</label><br><br>
+                    <select id="prirotiy" >
+                        <option value="critical" id="critical">Criitical</option>
+                        <option value="high" id="high">High</option>
+                        <option value="medium" id="medium" selected>Medium</option>
+                        <option value="low" id="low">Low</option>
+                    </select><br>
+               
+                    <select class="ticketForm" id="assigned">
+                        <option>Mark</option>
+                        <option>John</option>
+                        <option>Ana</option>
+                    </select><br>
+
+                    <button id="button" class="ticketForm" type="submit">Submit</button>
+                </form><br><br>
+
+             </div>
+                <div class="right">
+
+                        <div id="filter" class="filter">
+                            <button class="filterBtn" if="allBtn">All</button>
+                            <button class="filterBtn" id="newestBtn">Newest</button>
+                            <button class="filterBtn">Oldest</button>
+                            <button class="filterBtn">By Priority</button>
+                            
+                            <select>
+                                <option ><button class="filterBtn">Default</button></option>
+                                <option><button class="filterBtn">By status</button></option>
+                                <option><button class="filterBtn">By priority</button></option>
+                            </select>
+                            <input type="search" id="serchBar" placeholder="search">
+                        </div>
+                        <p id="showNmb">Showing 3 of 12 ticket</p>
+
+                <div class="ticket-container">
+                    <div class="ticket_area">    
+                    <div class="sampleTicked_Id">
+                        <div id="ticket_header">
+                            <h4 id="ticketh4">Login page error</h4>
+                        </div>
+                        <div>
+                            <p id="description_sample">User cannot log in on site. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt distinctio beatae excepturi optio aut architecto explicabo nostrum praesentium nam quam velit aspernatur quasi expedita dicta iure perspiciatis, dolorum quaerat amet.</p>
+
+                            <div class="container_ticket">
+                                <div class="ticket_left">
+                                    <label>Status: </label>
+                                    <span class="sample-status-open">Open</span><br>
+                                    <label>Priority: </label>
+                                    <span class="sample-priority">Medium</span><br>
+                                    <label>Assigned to: </label>
+                                    <span class="sample-assigned-to">Ana</span>
+                                </div>
+                                <div class="ticket_right">
+                                    <button class="right_btn" id="delete_btn">Delete</button><br>
+                                    <button class="right_btn" id="edit_btn">Edit</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sampleTicked_Id">
+                        <div id="ticket_header">
+                            <h4 id="ticketh4">Login page error</h4>
+                        </div>
+                        <div>
+                            <p id="description_sample">User cannot log in on site. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt distinctio beatae excepturi optio aut architecto explicabo nostrum praesentium nam quam velit aspernatur quasi expedita dicta iure perspiciatis, dolorum quaerat amet.</p>
+
+                            <div class="container_ticket">
+                                <div class="ticket_left">
+                                    <label>Status: </label>
+                                    <span class="sample-status-open">Open</span><br>
+                                    <label>Priority: </label>
+                                    <span class="sample-priority">Medium</span><br>
+                                    <label>Assigned to: </label>
+                                    <span class="sample-assigned-to">Ana</span>
+                                </div>
+                                <div class="ticket_right">
+                                    <button class="right_btn" id="delete_btn">Delete</button><br>
+                                    <button class="right_btn" id="edit_btn">Edit</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sampleTicked_Id">
+                        <div id="ticket_header">
+                            <h4 id="ticketh4">Login page error</h4>
+                        </div>
+                        <div>
+                            <p id="description_sample">User cannot log in on site. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt distinctio beatae excepturi optio aut architecto explicabo nostrum praesentium nam quam velit aspernatur quasi expedita dicta iure perspiciatis, dolorum quaerat amet.</p>
+
+                            <div class="container_ticket">
+                                <div class="ticket_left">
+                                    <label>Status: </label>
+                                    <span class="sample-status-open">Open</span><br>
+
+                                    <label>Priority: </label>
+                                    <span class="sample-priority" >Medium</span><br>
+
+                                    <label>Assigned to: </label>
+                                    <span class="sample-assigned-to">Ana</span>
+                                </div>
+
+                                <div class="ticket_right">
+                                    <button class="right_btn" id="delete_btn">Delete</button><br>
+                                    <button class="right_btn" id="edit_btn">Edit</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>    
+        <footer>
+            <h3>Coppyright © 2026</h5>
+        </footer>
 </body>
 </html>
